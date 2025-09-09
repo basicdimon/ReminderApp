@@ -86,4 +86,4 @@ MIT License
 
 ## Автор
 
-Developer - developer@example.com
+basic-dimon - https://github.com/basic-dimon
