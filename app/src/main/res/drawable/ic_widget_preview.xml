@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="250dp"
+    android:height="110dp"
+    android:viewportWidth="250"
+    android:viewportHeight="110">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M12,0L238,0A12,12 0,0 1,250 12L250,98A12,12 0,0 1,238 110L12,110A12,12 0,0 1,0 98L0,12A12,12 0,0 1,12 0z" />
+    
+    <!-- Border -->
+    <path
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M12,0L238,0A12,12 0,0 1,250 12L250,98A12,12 0,0 1,238 110L12,110A12,12 0,0 1,0 98L0,12A12,12 0,0 1,12 0z" />
+    
+    <!-- Title -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M20,20L230,20L230,35L20,35Z" />
+    
+    <!-- Reminder items -->
+    <path
+        android:fillColor="#666666"
+        android:pathData="M20,45L200,45L200,55L20,55Z" />
+    
+    <path
+        android:fillColor="#999999"
+        android:pathData="M20,50L150,50L150,55L20,55Z" />
+    
+    <path
+        android:fillColor="#666666"
+        android:pathData="M20,65L180,65L180,75L20,75Z" />
+    
+    <path
+        android:fillColor="#999999"
+        android:pathData="M20,70L130,70L130,75L20,75Z" />
+    
+    <path
+        android:fillColor="#666666"
+        android:pathData="M20,85L160,85L160,95L20,95Z" />
+    
+    <path
+        android:fillColor="#999999"
+        android:pathData="M20,90L110,90L110,95L20,95Z" />
+    
+    <!-- Clock icon -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M220,55m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M220,45L220,55L225,60Z" />
+    
+</vector>

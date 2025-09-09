@@ -1,0 +1,262 @@
+<resources>
+    <string name="app_name">Напоминания</string>
+    
+    <!-- Navigation -->
+    <string name="nav_today">Сегодня</string>
+    <string name="nav_plan">План</string>
+    <string name="nav_all">Все</string>
+    <string name="nav_settings">Настройки</string>
+    
+    <!-- Reminder Actions -->
+    <string name="add_reminder">Добавить напоминание</string>
+    <string name="edit_reminder">Редактировать</string>
+    <string name="delete_reminder">Удалить</string>
+    <string name="complete_reminder">Выполнено</string>
+    <string name="snooze_reminder">Отложить</string>
+    <string name="skip_reminder">Пропустить</string>
+    
+    <!-- Reminder Fields -->
+    <string name="reminder_title">Название</string>
+    <string name="reminder_note">Заметка</string>
+    <string name="reminder_date">Дата</string>
+    <string name="reminder_time">Время</string>
+    <string name="reminder_repeat">Повтор</string>
+    <string name="reminder_priority">Приоритет</string>
+    <string name="reminder_tags">Теги</string>
+    
+    <!-- Repeat Options -->
+    <string name="repeat_none">Не повторять</string>
+    <string name="repeat_daily">Ежедневно</string>
+    <string name="repeat_weekly">Еженедельно</string>
+    <string name="repeat_monthly">Ежемесячно</string>
+    <string name="repeat_weekdays">По будням</string>
+    <string name="repeat_custom">Настроить</string>
+    
+    <!-- Priority Levels -->
+    <string name="priority_low">Низкий</string>
+    <string name="priority_medium">Средний</string>
+    <string name="priority_high">Высокий</string>
+    <string name="priority_critical">Критичный</string>
+    
+    <!-- Voice Recognition -->
+    <string name="voice_button">Голосовой ввод</string>
+    <string name="voice_listening">Слушаю...</string>
+    <string name="voice_error">Ошибка распознавания</string>
+    <string name="voice_permission_required">Требуется разрешение на запись аудио</string>
+    
+    <!-- Notifications -->
+    <string name="notification_permission_title">Разрешение на уведомления</string>
+    <string name="notification_permission_message">Разрешите уведомления для получения напоминаний</string>
+    <string name="notification_permission_grant">Разрешить</string>
+    <string name="notification_permission_deny">Отклонить</string>
+    <string name="notification_channel_reminders">Напоминания</string>
+    <string name="notification_channel_reminders_description">Уведомления о напоминаниях</string>
+    <string name="notification_channel_urgent">Срочные напоминания</string>
+    <string name="notification_channel_urgent_description">Уведомления о срочных напоминаниях</string>
+    <string name="dismiss">Отклонить</string>
+    <string name="notification_channel_critical">Критичные напоминания</string>
+    <string name="notification_snooze_5">5 мин</string>
+    <string name="notification_snooze_10">10 мин</string>
+    <string name="notification_snooze_15">15 мин</string>
+    
+    <!-- Snooze Options -->
+    <string name="snooze_5_minutes">5 минут</string>
+    <string name="snooze_10_minutes">10 минут</string>
+    <string name="snooze_15_minutes">15 минут</string>
+    <string name="snooze_30_minutes">30 минут</string>
+    <string name="snooze_1_hour">1 час</string>
+    <string name="snooze_custom_time">Другое время</string>
+    <string name="snooze_5_min">5 мин</string>
+    <string name="snooze_10_min">10 мин</string>
+    <string name="snooze_15_min">15 мин</string>
+    <string name="snooze_30_min">30 мин</string>
+    <string name="snooze_custom">Другое</string>
+    <string name="notification_action_complete">Выполнить</string>
+    <string name="notification_action_snooze">Отложить</string>
+    <string name="notification_action_view">Просмотр</string>
+    <string name="notification_channel_description">Уведомления о напоминаниях</string>
+    <string name="notification_channel_name">Напоминания</string>
+    <string name="notification_title">Напоминание</string>
+    
+    <!-- Voice Input -->
+    <string name="voice_input_title">Голосовой ввод</string>
+    <string name="start_voice_input">Начать голосовой ввод</string>
+    <string name="stop_voice_input">Остановить голосовой ввод</string>
+    <string name="voice_initializing">Инициализация...</string>
+    <string name="voice_speaking">Говорите...</string>
+    <string name="voice_processing">Обработка...</string>
+    <string name="voice_not_available">Голосовой ввод недоступен</string>
+    <string name="voice_input_hint">Скажите текст напоминания</string>
+    <string name="voice_input_listening">Слушаю...</string>
+    <string name="voice_input_error">Ошибка распознавания речи</string>
+    <string name="voice_input_no_match">Речь не распознана</string>
+    <string name="voice_input_permission_denied">Разрешение на микрофон отклонено</string>
+    <string name="speak_now">Говорите сейчас</string>
+    
+    <!-- Settings -->
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_sound">Звук</string>
+    <string name="settings_vibration">Вибрация</string>
+    <string name="settings_snooze_default">Отложить по умолчанию</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_backup">Резервная копия</string>
+    <string name="settings_export">Экспорт</string>
+    <string name="settings_import">Импорт</string>
+    
+    <!-- Common -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Изменить</string>
+    <string name="done">Готово</string>
+    <string name="ok">ОК</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="back">Назад</string>
+    <string name="search_reminders">Поиск напоминаний</string>
+    <string name="create_reminder">Создать напоминание</string>
+    <string name="no_reminders">Нет напоминаний</string>
+    <string name="no_reminders_description">Создайте первое напоминание, нажав на кнопку +</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error_loading_reminders">Ошибка загрузки напоминаний</string>
+    <string name="duplicate">Дублировать</string>
+    <string name="home">Главная</string>
+    <string name="no_search_results">Ничего не найдено</string>
+    <string name="note">Заметка</string>
+    <string name="note_hint">Добавьте заметку (необязательно)</string>
+    <string name="priority">Приоритет</string>
+    <string name="reminders">Напоминания</string>
+    <string name="repeat">Повтор</string>
+    <string name="repeat_yearly">Ежегодно</string>
+    <string name="search">Поиск</string>
+    <string name="search_hint">Поиск напоминаний...</string>
+    <string name="search_results">Результаты поиска</string>
+    <string name="select_date">Выберите дату</string>
+    <string name="select_time">Выберите время</string>
+    <string name="share">Поделиться</string>
+    <string name="tags">Теги</string>
+    <string name="tags_hint">Добавьте теги через запятую</string>
+    <string name="title">Заголовок</string>
+    <string name="title_hint">Введите заголовок напоминания</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="voice_input">Голосовой ввод</string>
+    <string name="voice_recognition_error">Ошибка распознавания речи</string>
+    <string name="yesterday">Вчера</string>
+    
+    <!-- Filter Chips -->
+    <string name="filter_all">Все</string>
+    <string name="filter_today">Сегодня</string>
+    <string name="filter_upcoming">Предстоящие</string>
+    <string name="filter_overdue">Просроченные</string>
+    <string name="filter_completed">Завершенные</string>
+    <string name="filter_active">Активные</string>
+    
+    <!-- Status -->
+    <string name="status_all">Все</string>
+    <string name="status_upcoming">Предстоящие</string>
+    <string name="status_overdue">Просроченные</string>
+    <string name="status_completed">Выполненные</string>
+    <string name="status_active">Активные</string>
+    <string name="status_pending">Ожидающие</string>
+    
+    <!-- Priority Descriptions -->
+    <string name="select_priority">Выберите приоритет</string>
+    <string name="priority_low_description">Обычные задачи</string>
+    <string name="priority_medium_description">Важные задачи</string>
+    <string name="priority_high_description">Срочные задачи</string>
+    
+    <!-- Repeat Descriptions -->
+    <string name="select_repeat">Выберите повторение</string>
+    <string name="repeat_daily_description">Каждый день</string>
+    <string name="repeat_weekly_description">Каждую неделю</string>
+    <string name="repeat_monthly_description">Каждый месяц</string>
+    <string name="repeat_daily_info">Напоминание будет повторяться каждый день</string>
+    <string name="repeat_weekly_info">Напоминание будет повторяться каждую неделю</string>
+    <string name="repeat_monthly_info">Напоминание будет повторяться каждый месяц</string>
+    
+    <!-- Date/Time -->
+    <string name="date_and_time">Дата и время</string>
+    <string name="date">Дата</string>
+    <string name="time">Время</string>
+    <string name="enable_notifications">Включить уведомления</string>
+    
+    <!-- Tags -->
+    <string name="add_tag">Добавить тег</string>
+    <string name="tag_placeholder">Введите тег</string>
+    <string name="remove_tag">Удалить тег</string>
+    <string name="tags_count_info">Тегов: %1$d/%2$d, символов: %3$d/%4$d</string>
+    <string name="no_tags_hint">Добавьте теги для лучшей организации напоминаний</string>
+    
+    <!-- Reminder Status -->
+    <string name="complete">Завершить</string>
+    <string name="snooze">Отложить</string>
+    <string name="overdue">Просрочено</string>
+    <string name="completed">Завершено</string>
+    <string name="today_at">Сегодня в %1$s</string>
+    <string name="tomorrow_at">Завтра в %1$s</string>
+    <string name="yesterday_at">Вчера в %1$s</string>
+    
+    <!-- Widget -->
+    <string name="widget_name">Напоминания</string>
+    <string name="widget_no_reminders">Нет напоминаний</string>
+    <string name="widget_description">Показывает ближайшие напоминания</string>
+    <string name="widget_title">Напоминания</string>
+    <string name="widget_title_short">Напоминания</string>
+    <string name="widget_footer">Нажмите для открытия</string>
+    <string name="next_reminder">Следующее: %1$s</string>
+    <string name="widget_add_reminder">Добавить напоминание</string>
+    <string name="widget_next_reminder">Следующее напоминание</string>
+    
+    <!-- Errors -->
+    <string name="error_title_required">Введите название напоминания</string>
+    <string name="error_date_invalid">Неверная дата</string>
+    <string name="error_time_invalid">Неверное время</string>
+    <string name="error_permission_denied">Разрешение отклонено</string>
+    <string name="error_date_required">Дата обязательна</string>
+    <string name="error_time_required">Время обязательно</string>
+    <string name="error_invalid_date">Неверная дата</string>
+    <string name="error_invalid_time">Неверное время</string>
+    <string name="error_past_date">Дата не может быть в прошлом</string>
+    <string name="error_saving_reminder">Ошибка сохранения напоминания</string>
+    <string name="error_deleting_reminder">Ошибка удаления напоминания</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings">Настройки</string>
+    <string name="data_management">Управление данными</string>
+    <string name="export_reminders">Экспорт напоминаний</string>
+    <string name="import_reminders">Импорт напоминаний</string>
+    <string name="create_backup">Создать резервную копию</string>
+    <string name="app_settings">Настройки приложения</string>
+    <string name="dark_theme">Темная тема</string>
+    <string name="notifications">Уведомления</string>
+    <string name="voice_control">Голосовое управление</string>
+    <string name="about_app">О приложении</string>
+    <string name="app_version">Версия: 1.0.0</string>
+    <string name="app_description">Приложение для управления напоминаниями с поддержкой голосового ввода, виджетов и планировщика задач.</string>
+    <string name="export_success">Данные успешно экспортированы</string>
+    <string name="import_success">Данные успешно импортированы</string>
+    <string name="backup_success">Резервная копия создана</string>
+    <string name="export_error">Ошибка экспорта</string>
+    <string name="import_error">Ошибка импорта</string>
+    <string name="backup_error">Ошибка создания резервной копии</string>
+    
+    <!-- Empty States -->
+    <string name="incomplete">Незавершенные</string>
+    <string name="create_first_reminder">Создайте первое напоминание</string>
+    <string name="all">Все</string>
+    <string name="enableNotifications">Включить уведомления</string>
+    
+    <!-- Messages -->
+    <string name="reminder_saved">Напоминание сохранено</string>
+    <string name="reminder_deleted_message">Напоминание удалено</string>
+    <string name="reminder_completed_message">Напоминание выполнено</string>
+    <string name="reminder_snoozed_message">Напоминание отложено</string>
+    <string name="reminder_created">Напоминание создано</string>
+    <string name="reminder_updated">Напоминание обновлено</string>
+    <string name="reminder_deleted">Напоминание удалено</string>
+    <string name="reminder_completed">Напоминание выполнено</string>
+    <string name="reminder_snoozed">Напоминание отложено</string>
+    
+</resources>
